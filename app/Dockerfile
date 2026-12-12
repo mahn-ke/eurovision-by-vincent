@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/playwright:v1.65.2-noble AS test
+FROM mcr.microsoft.com/playwright:v1.66.0-noble AS test
 
 WORKDIR /app
 COPY ./ /app
