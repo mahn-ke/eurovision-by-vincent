@@ -16,7 +16,7 @@ FROM scratch AS test-results
 COPY --from=test /app/test-results /test-results
 COPY --from=test /app/playwright-report /playwright-report
 
-FROM node:26-alpine AS runtime
+FROM node:24.24.0-alpine AS runtime
 
 WORKDIR /app
 COPY ./ /app
