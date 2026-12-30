@@ -3,7 +3,7 @@ version: "3.8"
 
 services:
   app:
-    image: ghcr.io/mahn-ke/eurovision-by-vincent:latest@sha256:3cda7322b5c585eb9813488b59e7385d86a165a7d71a582142f8e7178ab7df3d
+    image: ghcr.io/mahn-ke/eurovision-by-vincent:latest@sha256:7253c2f6c6261cd6f4bbd9e8011277e9536571a10e57d0e9ca60cc3c3c6ed324
     restart: on-failure:5
     environment:
       - PORT=3000
